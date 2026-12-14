@@ -1,6 +1,6 @@
 use serde::Deserialize;
 
-use alloy::primitives::Address;
+use alloy_primitives::Address;
 
 use crate::{
     info::{AssetPosition, Level, MarginSummary},

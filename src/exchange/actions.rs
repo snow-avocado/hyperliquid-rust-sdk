@@ -1,8 +1,6 @@
-use alloy::{
-    dyn_abi::Eip712Domain,
-    primitives::{keccak256, Address, B256},
-    sol_types::{eip712_domain, SolValue},
-};
+use alloy_dyn_abi::Eip712Domain;
+use alloy_primitives::{keccak256, Address, B256};
+use alloy_sol_types::{eip712_domain, SolValue};
 use serde::{Deserialize, Serialize, Serializer};
 
 use super::{cancel::CancelRequestCloid, BuilderInfo};

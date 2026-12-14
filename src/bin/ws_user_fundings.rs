@@ -1,4 +1,4 @@
-use alloy::primitives::address;
+use alloy_primitives::address;
 use hyperliquid_rust_sdk::{BaseUrl, InfoClient, Message, Subscription};
 use log::info;
 use tokio::{

@@ -1,7 +1,6 @@
-use alloy::{
-    primitives::B256,
-    signers::{local::PrivateKeySigner, Signature, SignerSync},
-};
+use alloy_primitives::B256;
+use alloy_signer::{Signature, SignerSync};
+use alloy_signer_local::PrivateKeySigner;
 
 use crate::{eip712::Eip712, prelude::*, signature::agent::l1, Error};
 

@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-use alloy::primitives::B128;
+use alloy_primitives::B128;
 use serde::Deserialize;
 
 #[derive(Deserialize, Debug, Clone)]

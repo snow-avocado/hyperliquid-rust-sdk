@@ -1,4 +1,4 @@
-use alloy::signers::local::PrivateKeySigner;
+use alloy_signer_local::PrivateKeySigner;
 use log::info;
 
 use hyperliquid_rust_sdk::{

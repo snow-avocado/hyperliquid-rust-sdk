@@ -1,7 +1,5 @@
-use alloy::{
-    dyn_abi::Eip712Domain,
-    primitives::{keccak256, B256},
-};
+use alloy_dyn_abi::Eip712Domain;
+use alloy_primitives::{keccak256, B256};
 
 pub trait Eip712 {
     fn domain(&self) -> Eip712Domain;

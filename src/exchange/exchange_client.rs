@@ -1,9 +1,8 @@
 use std::collections::HashMap;
 
-use alloy::{
-    primitives::{keccak256, Address, Signature, B256},
-    signers::local::PrivateKeySigner,
-};
+use alloy_primitives::{keccak256, Address, B256};
+use alloy_signer::Signature;
+use alloy_signer_local::PrivateKeySigner;
 use log::debug;
 use reqwest::Client;
 use serde::{ser::SerializeStruct, Deserialize, Serialize, Serializer};
@@ -886,7 +885,7 @@ fn round_to_significant_and_decimal(value: f64, sig_figs: u32, max_decimals: u32
 mod tests {
     use std::str::FromStr;
 
-    use alloy::primitives::address;
+    use alloy_primitives::address;
 
     use super::*;
     use crate::{

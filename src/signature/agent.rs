@@ -1,10 +1,7 @@
 pub(crate) mod l1 {
-    use alloy::{
-        dyn_abi::Eip712Domain,
-        primitives::{Address, B256},
-        sol,
-        sol_types::{eip712_domain, SolStruct},
-    };
+    use alloy_dyn_abi::Eip712Domain;
+    use alloy_primitives::{Address, B256};
+    use alloy_sol_types::{eip712_domain, sol, SolStruct};
 
     use crate::eip712::Eip712;
 

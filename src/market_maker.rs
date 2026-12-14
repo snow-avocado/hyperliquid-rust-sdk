@@ -1,4 +1,5 @@
-use alloy::{primitives::Address, signers::local::PrivateKeySigner};
+use alloy_primitives::Address;
+use alloy_signer_local::PrivateKeySigner;
 use log::{error, info};
 use tokio::sync::mpsc::unbounded_channel;
 

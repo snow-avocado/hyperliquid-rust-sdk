@@ -1,4 +1,5 @@
-use alloy::{primitives::address, signers::local::PrivateKeySigner};
+use alloy_primitives::address;
+use alloy_signer_local::PrivateKeySigner;
 use hyperliquid_rust_sdk::{BaseUrl, ExchangeClient};
 use log::info;
 
